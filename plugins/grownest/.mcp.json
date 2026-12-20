@@ -1,0 +1,6 @@
+{
+  "grownest": {
+    "type": "http",
+    "url": "https://app.grownesthq.com/api/mcp"
+  }
+}

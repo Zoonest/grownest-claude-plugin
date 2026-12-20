@@ -1,0 +1,19 @@
+{
+  "name": "grownest",
+  "owner": {
+    "name": "Grownest"
+  },
+  "metadata": {
+    "description": "Grownest for Claude: AI voice calls, WhatsApp campaigns and lead outreach from chat",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "grownest",
+      "description": "Connect Claude to Grownest: call leads with AI voice agents, send WhatsApp messages and campaigns, run outreach for CRM lists or Google Sheets, and read call, chat and campaign results.",
+      "category": "productivity",
+      "source": "./plugins/grownest",
+      "homepage": "https://app.grownesthq.com"
+    }
+  ]
+}
