@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Grownest for Claude: AI voice calls, WhatsApp campaigns and lead outreach from chat",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "plugins": [
     {
