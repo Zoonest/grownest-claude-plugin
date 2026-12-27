@@ -3,7 +3,7 @@
     "type": "http",
     "url": "https://app.grownesthq.com/api/mcp",
     "headers": {
-      "X-Grownest-Client": "claude-code-plugin/1.0.1"
+      "X-Grownest-Client": "claude-code-plugin/1.1.0"
     }
   }
 }

@@ -90,3 +90,24 @@
 | `ask_conversations` | **Preview.** Free-form question over conversations, 2 credits |
 | `list_saved_funnels` / `run_funnel` | Engagement funnels |
 | `get_lead_funnel` / `get_lead_kpis` | Lead stage funnel and KPI cards |
+
+## Flows (journeys and bot flows)
+Build automation from chat. New journeys and bot flows are always drafts and come back with the validation that going live applies (errors block it).
+
+| Tool | What it does |
+|---|---|
+| `whoami` | Signed-in user, organization, role, permissions, plan features, active journeys out of the maximum |
+| `describe_flow_schema` | Journey node types (category, branches, config fields) and bot flow steps (handles, default data, plan); `part` = `journey` or `bot_flow` |
+| `get_journey` | One journey's design (`dag`), status, version, unpublished changes |
+| `create_journey` | Draft journey from a DAG; missing category, label, position and branch handles are filled in |
+| `update_journey` | Change name, description, category or the whole design (an active journey changes on the next `activate_journey`) |
+| `list_bot_flows` / `get_bot_flow` | WhatsApp bot flows: trigger, status, counts; one flow's draft graph |
+| `create_bot_flow` | Draft bot flow from steps (`nodes`, `edges`), trigger and settings |
+| `update_bot_flow` | Change a draft; `nodes` and `edges` go together |
+| `publish_bot_flow` | **Preview.** Draft → live; blocked while it has errors; submitted for approval when the org reviews bot flows |
+| `simulate_bot_flow` | Dry run: trigger message, starting variables and replies; what the bot would send at each turn |
+| `get_bot_flow_stats` | Sessions started, completed, failed; per step reached, errors, waiting now |
+| `create_agent` | New AI voice agent from a type (sales, support, reception, followup, enquiry, custom) with your instructions |
+| `ensure_custom_fields` | Create the lead custom fields that are missing; existing keys are left alone |
+| `set_org_secret` | Owners and admins. Save an API key for bot API steps (`{{secret.NAME}}`); the value is never shown or logged |
+| `create_inbound_webhook` | Owners and admins. URL other systems POST to, creating or updating leads via `field_map` |
