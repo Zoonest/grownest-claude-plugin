@@ -107,6 +107,8 @@ Build automation from chat. New journeys and bot flows are always drafts and com
 | `publish_bot_flow` | **Preview.** Draft → live; blocked while it has errors; submitted for approval when the org reviews bot flows |
 | `simulate_bot_flow` | Dry run: trigger message, starting variables and replies; what the bot would send at each turn |
 | `get_bot_flow_stats` | Sessions started, completed, failed; per step reached, errors, waiting now |
+| `pause_bot_flow` | Stop a live bot flow starting new conversations (keywords, journeys); people already in it can finish; `publish_bot_flow` makes it live again |
+| `send_bot_flow_test` | **Preview.** Run the draft for real on one WhatsApp number (your own phone), without publishing; message the business number from that phone first (WhatsApp 24-hour rule) |
 | `create_agent` | New AI voice agent from a type (sales, support, reception, followup, enquiry, custom) with your instructions |
 | `ensure_custom_fields` | Create the lead custom fields that are missing; existing keys are left alone |
 | `set_org_secret` | Owners and admins. Save an API key for bot API steps (`{{secret.NAME}}`); the value is never shown or logged |
